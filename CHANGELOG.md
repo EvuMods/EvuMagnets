@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.6](https://github.com/EvuMods/EvuMagnets/compare/v0.4.5...v0.4.6) (2026-11-30)
+
+
+### Bug Fixes
+
+* rebuild against Valheim 27032955 ([bbbd71e](https://github.com/EvuMods/EvuMagnets/commit/bbbd71ec66d48b818b3402fcc5425cc5b26c67db))
+
 ## [0.4.5](https://github.com/EvuMods/EvuMagnets/compare/v0.4.4...v0.4.5) (2026-11-26)
 
 
